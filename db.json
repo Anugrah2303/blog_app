@@ -1,0 +1,20 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Getting Started with Next.js 14",
+      "content": "Next.js 14 brings exciting features like Server Actions, Partial Prerendering, and improved performance. In this guide, we'll explore the key improvements and how to leverage them in your projects. The App Router has become the recommended way to build Next.js applications, offering layouts, server components, and streaming out of the box.",
+      "author": "Arjun Mehta",
+      "category": "Technology",
+      "tags": [
+        "nextjs",
+        "react",
+        "javascript"
+      ],
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "updatedAt": "2024-01-15T10:00:00.000Z",
+      "published": true,
+      "views": 1
+    }
+  ]
+}
