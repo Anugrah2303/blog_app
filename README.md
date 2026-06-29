@@ -95,7 +95,7 @@ http://localhost:3000
 If JSON Server is not started automatically:
 
 ```bash
-npx json-server --watch db.json --port 3001
+npx json-server --watch db.json --port 5000
 ```
 
 API Endpoint:
