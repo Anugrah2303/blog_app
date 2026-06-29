@@ -23,13 +23,44 @@ A modern blog application built with Next.js that allows users to browse, read, 
 ## 📂 Project Structure
 
 ```
-blog-app/
-├── app/
-├── components/
-├── public/
+├── src
+│   ├── app
+│   │   ├── blog
+│   │   │   ├── [id]
+│   │   │   │   ├── edit
+│   │   │   │   │   └── page.tsx
+│   │   │   │   └── page.tsx
+│   │   │   └── new
+│   │   │       └── page.tsx
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── components
+│   │   ├── Navbar.tsx
+│   │   ├── PostCard.tsx
+│   │   ├── PostForm.tsx
+│   │   ├── ReduxProvider.tsx
+│   │   └── SearchAndFilter.tsx
+│   ├── lib
+│   │   └── api.ts
+│   ├── store
+│   │   ├── slices
+│   │   │   └── postsSlice.ts
+│   │   ├── hooks.ts
+│   │   ├── selectors.ts
+│   │   └── store.ts
+│   └── types
+│       └── types.ts
+├── .gitignore
+├── README.md
 ├── db.json
+├── next-env.d.ts
+├── next.config.js
+├── package-lock.json
 ├── package.json
-└── README.md
+├── postcss.config.js
+├── tailwind.config.ts
+└── tsconfig.json
 ```
 
 ## ⚙️ Installation
