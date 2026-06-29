@@ -1,14 +1,6 @@
 import { createSlice, createAsyncThunk, PayloadAction } from "@reduxjs/toolkit";
-import { Post, PostFormData, FilterState } from "@/src/types/types";
+import { Post, PostFormData, FilterState, type PostsState } from "@/src/types/types";
 import { postsApi } from "@/src/lib/api";
-
-interface PostsState {
-  items: Post[];
-  selectedPost: Post | null;
-  status: "idle" | "loading" | "succeeded" | "failed";
-  error: string | null;
-  filters: FilterState;
-}
 
 const initialState: PostsState = {
   items: [],

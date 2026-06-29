@@ -1,20 +1,132 @@
 {
   "posts": [
     {
-      "id": "1",
-      "title": "Getting Started with Next.js 14",
-      "content": "Next.js 14 brings exciting features like Server Actions, Partial Prerendering, and improved performance. In this guide, we'll explore the key improvements and how to leverage them in your projects. The App Router has become the recommended way to build Next.js applications, offering layouts, server components, and streaming out of the box.",
-      "author": "Arjun Mehta",
-      "category": "Technology",
+      "id": "3",
+      "title": "5 Budget Travel Destinations in India",
+      "content": "Traveling doesn't have to be expensive. Places like Rishikesh, Udaipur, Hampi, Darjeeling, and Kasol offer amazing experiences without burning a hole in your pocket.",
+      "author": "Neha Sharma",
+      "category": "Travel",
       "tags": [
-        "nextjs",
-        "react",
-        "javascript"
+        "travel",
+        "india",
+        "budget"
       ],
-      "createdAt": "2024-01-15T10:00:00.000Z",
-      "updatedAt": "2024-01-15T10:00:00.000Z",
+      "createdAt": "2024-03-05T14:20:00.000Z",
+      "updatedAt": "2024-03-05T14:20:00.000Z",
       "published": true,
-      "views": 1
+      "views": 410
+    },
+    {
+      "id": "4",
+      "title": "How I Cracked My First Software Job",
+      "content": "As a fresher, I focused on building projects, practicing DSA daily, and applying consistently. My MERN stack portfolio and GitHub projects helped me land interviews and eventually my first job.",
+      "author": "Vikram Singh",
+      "category": "Career",
+      "tags": [
+        "career",
+        "mern",
+        "jobs"
+      ],
+      "createdAt": "2024-03-18T12:15:00.000Z",
+      "updatedAt": "2024-03-18T12:15:00.000Z",
+      "published": true,
+      "views": 589
+    },
+    {
+      "id": "5",
+      "title": "Simple Home Workout for Busy Professionals",
+      "content": "You don't need a gym to stay fit. Just 30 minutes of bodyweight exercises like push-ups, squats, lunges, and planks can improve your strength and overall health.",
+      "author": "Ananya Verma",
+      "category": "Fitness",
+      "tags": [
+        "fitness",
+        "health",
+        "workout"
+      ],
+      "createdAt": "2024-04-02T08:00:00.000Z",
+      "updatedAt": "2024-04-02T08:00:00.000Z",
+      "published": true,
+      "views": 322
+    },
+    {
+      "id": "6",
+      "title": "How to Save Money Every Month",
+      "content": "Start by tracking your expenses, creating a monthly budget, avoiding unnecessary subscriptions, and investing through SIPs. Small savings today can build wealth in the future.",
+      "author": "Karan Joshi",
+      "category": "Finance",
+      "tags": [
+        "finance",
+        "saving",
+        "investment"
+      ],
+      "createdAt": "2024-04-20T11:45:00.000Z",
+      "updatedAt": "2024-04-20T11:45:00.000Z",
+      "published": true,
+      "views": 267
+    },
+    {
+      "id": "7",
+      "title": "Why Every Student Should Learn Programming",
+      "content": "Programming improves logical thinking and opens doors to careers in software development, AI, web development, and cybersecurity. Start with JavaScript or Python and build small projects.",
+      "author": "Priya Nair",
+      "category": "Education",
+      "tags": [
+        "coding",
+        "students",
+        "programming"
+      ],
+      "createdAt": "2024-05-08T15:10:00.000Z",
+      "updatedAt": "2024-05-08T15:10:00.000Z",
+      "published": true,
+      "views": 483
+    },
+    {
+      "id": "8",
+      "title": "Celebrating Diwali with Family",
+      "content": "Diwali is more than just lights and crackers. It's about spending time with family, decorating homes, preparing sweets, performing Lakshmi Puja, and creating unforgettable memories together.",
+      "author": "Sneha Kapoor",
+      "category": "Lifestyle",
+      "tags": [
+        "diwali",
+        "festival",
+        "family"
+      ],
+      "createdAt": "2024-10-25T18:00:00.000Z",
+      "updatedAt": "2024-10-25T18:00:00.000Z",
+      "published": true,
+      "views": 756
+    },
+    {
+      "id": "9",
+      "title": "Top Cafes to Visit in Pune",
+      "content": "Pune is home to many cozy cafes perfect for students and professionals. Whether you're looking for great coffee, peaceful workspaces, or delicious desserts, these cafes won't disappoint.",
+      "author": "Rahul Deshmukh",
+      "category": "Travel",
+      "tags": [
+        "pune",
+        "cafes",
+        "food"
+      ],
+      "createdAt": "2024-06-14T13:25:00.000Z",
+      "updatedAt": "2024-06-14T13:25:00.000Z",
+      "published": true,
+      "views": 198
+    },
+    {
+      "id": "10",
+      "title": "Monsoon Road Trip to Lonavala",
+      "content": "The drive from Mumbai to Lonavala during monsoon is breathtaking. Green hills, waterfalls, hot chai, and vada pav make it one of the best weekend getaways in Maharashtra.",
+      "author": "Amit Kulkarni",
+      "category": "Travel",
+      "tags": [
+        "lonavala",
+        "monsoon",
+        "roadtrip"
+      ],
+      "createdAt": "2024-07-10T07:45:00.000Z",
+      "updatedAt": "2024-07-10T07:45:00.000Z",
+      "published": true,
+      "views": 541
     }
   ]
 }

@@ -82,9 +82,6 @@ npm run start    # Start production server
 npm run lint     # Run ESLint
 ```
 
-## 📸 Screenshots
-
-Add screenshots of your application here.
 
 ## 🔮 Future Improvements
 
@@ -99,7 +96,9 @@ Add screenshots of your application here.
 
 Anugrah Rakholiya
 
-GitHub: https://github.com/your-github-username
+GitHub: https://github.com/Anugrah2303/blog_app
+
+Explanation Video: https://drive.google.com/file/d/1r8WEaNsDMX9OUlnaELh921yvdOwkzqez/view?usp=drive_link
 
 ## 📄 License
 

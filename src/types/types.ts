@@ -24,3 +24,11 @@ export interface FilterState {
   sortField: SortField;
   sortOrder: SortOrder;
 }
+
+export interface PostsState {
+  items: Post[];
+  selectedPost: Post | null;
+  status: "idle" | "loading" | "succeeded" | "failed";
+  error: string | null;
+  filters: FilterState;
+}
